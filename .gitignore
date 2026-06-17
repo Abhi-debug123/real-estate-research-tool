@@ -1,0 +1,6 @@
+.env
+.venv/
+resources/vectorstore/
+__pycache__/
+*.pyc
+.idea/

@@ -1,0 +1,12 @@
+python-dotenv
+streamlit
+unstructured
+langchain-chroma
+langchain-groq
+langchain-community
+protobuf
+langchain-huggingface
+langchain-core
+sentence-transformers
+torch
+torchvision
