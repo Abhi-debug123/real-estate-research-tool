@@ -1,5 +1,5 @@
 from uuid import uuid4
-
+from prompt import prompt
 from dotenv import load_dotenv
 from pathlib import Path
 from langchain_community.document_loaders import UnstructuredURLLoader
@@ -75,17 +75,6 @@ def generate_answer(query):
     if vector_store:
         retriever = vector_store.as_retriever()
 
-        prompt = ChatPromptTemplate.from_template("""
-        Answer the question based only on the following context.
-        Be specific and include any dates, numbers, or statistics mentioned.
-
-        Context:
-        {context}
-
-        Question: {question}
-
-        Answer:
-        """)
 
         def format_docs(docs):
             return "\n\n".join(doc.page_content for doc in docs)
